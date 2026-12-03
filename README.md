@@ -1,48 +1,37 @@
-I’m a front-end web developer excited about creating helpful applications built on microservices to save users time and money.
+I build web apps with React and TypeScript on the front end and Rails behind them, with tests and CI from the first commit.
 
-- 🔭 I’m currently working on React/Redux products
-- 🧐 I’m currently learning Ruby/Rails
-- 😄 Pronouns: (He/Him)
+- 🔭 Lately: Rails 8 + Hotwire, React 19, and comparing the two side by side
+- 🧰 Every project ships with Vitest/RSpec, Playwright e2e, and GitHub Actions
+- 😄 Pronouns: He/Him
 
 ## About me
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/craigmcnaughton)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge)](https://www.linkedin.com/in/craigmcnaughton)
+[![Website](https://img.shields.io/badge/craigmcn.com-333333?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.craigmcn.com/)
+
+## Recent work
+
+- **[Community Bookshelf](https://github.com/craigmcn/community_bookshelf)**: one reading-list app built four ways (Hotwire monolith, [React islands](https://github.com/craigmcn/bookshelf-islands), [Rails API](https://github.com/craigmcn/bookshelf-api) + [React SPA](https://github.com/craigmcn/bookshelf-spa)), all passing the same Playwright suite
+- **[stimulus-snippets](https://stimulus-snippets.dev)**: copy-paste Stimulus controllers for Rails, files you own rather than a package ([demo app](https://github.com/craigmcn/stimulus-snippets-demo))
+- **[rails-app-template](https://github.com/craigmcn/rails-app-template)**: starts new Rails apps with Pundit authorization already in place
+- **[Fivefold](https://www.craigmcn.com/fivefold/)**: an endless five-letter word game, offline PWA with daily stages and streaks
+- **[Queen Bee](https://www.craigmcn.com/queen-bee/)**: Spelling Bee hints built from about 3,000 real puzzles, refreshed by a scheduled Action
+- **[Albert CSS](https://albertcss.craigmcn.com/)**: my own CSS framework, used across all of the above
+
+More small tools at [craigmcn.com](https://www.craigmcn.com/): [sudoku](https://www.craigmcn.com/sudoku/), [colours](https://www.craigmcn.com/colours/), [wordle-helper](https://www.craigmcn.com/wordle-helper/), [unixtime](https://www.craigmcn.com/unixtime/), and more.
 
 ## Tech stack
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![Markdown](https://img.shields.io/badge/Markdown-000000?style=for-the-badge&logo=markdown&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![SASS](https://img.shields.io/badge/Sass-CC6699?style=for-the-badge&logo=sass&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![Javascript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![jQuery](https://img.shields.io/badge/jQuery-0769AD?style=for-the-badge&logo=jquery&logoColor=white)
-![Typescript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Redux](https://img.shields.io/badge/Redux-593D88?style=for-the-badge&logo=redux&logoColor=white)
-![Vite](https://img.shields.io/badge/vite-646cff?style=for-the-badge&logo=vite&logoColor=white)
-![Webpack](https://img.shields.io/badge/webpack-%238DD6F9.svg?style=for-the-badge&logo=webpack&logoColor=black)
-![Gulp](https://img.shields.io/badge/-Gulp-red?style=for-the-badge&logo=data%3Aimage%2Fpng%3Bbase64%2CiVBORw0KGgoAAAANSUhEUgAAAAYAAAAOCAMAAAA7QZ0XAAAABlBMVEUAAAD%2F%2F%2F%2Bl2Z%2FdAAAAAXRSTlMAQObYZgAAABdJREFUeAFjAAFGRjSSEQzwUgwQkjAFAAtaAD0Ls2nMAAAAAElFTkSuQmCC&logoColor=white)
-![Gatsby](https://img.shields.io/badge/Gatsby-663399?style=for-the-badge&logo=gatsby&logoColor=white)
-![GraphQL](https://img.shields.io/badge/GraphQl-E10098?style=for-the-badge&logo=graphql&logoColor=white)
-![Rails](https://img.shields.io/badge/Rails-cc0000?style=for-the-badge&logo=ruby-on-rails&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+![Rails](https://img.shields.io/badge/Rails-CC0000?style=for-the-badge&logo=rubyonrails&logoColor=white)
+![Hotwire](https://img.shields.io/badge/Hotwire-FFE801?style=for-the-badge&logo=hotwire&logoColor=black)
+![Stimulus](https://img.shields.io/badge/Stimulus-77E8B9?style=for-the-badge&logo=stimulus&logoColor=black)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![SQL Server](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![VSCode](https://img.shields.io/badge/Visual_Studio_Code-0078D4?style=for-the-badge&logo=visual%20studio%20code&logoColor=white)
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=craigmcn&layout=compact&theme=dark)
- 
-<!--
-**craigmcn/craigmcn** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- ⚡ Fun fact: ...
--->
+![Sass](https://img.shields.io/badge/Sass-CC6699?style=for-the-badge&logo=sass&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=for-the-badge&logo=vitest&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge)
+![Storybook](https://img.shields.io/badge/Storybook-FF4785?style=for-the-badge&logo=storybook&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-FF9900?style=for-the-badge)
