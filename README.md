@@ -7,7 +7,6 @@ I build web apps with React and TypeScript on the front end and Rails behind the
 ## About me
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge)](https://www.linkedin.com/in/craigmcnaughton)
 [![Website](https://img.shields.io/badge/craigmcn.com-333333?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.craigmcn.com/)
-[![Blog](https://img.shields.io/badge/Blog-craigmcn.ca-555555?style=for-the-badge&logo=rss&logoColor=white)](https://craigmcn.ca/)
 
 ## Recent work
 
